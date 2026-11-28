@@ -1,32 +1,34 @@
 <div align="center">
-  <img src="./github-header-image.svg" alt="Luca Baeyens, backend engineer" width="100%">
+  <img src="./github-header-image.svg" alt="Luca Baeyens, software and ML engineer" width="100%">
 </div>
 
 ## About
 
-I'm **Luca Baeyens** ([lucabae](https://lucabae.com)), a backend engineer in Madrid. I've been writing code since 2022, before university: I started with the web because it was the fastest way to ship something real, and stayed with the backend — APIs, data models, authentication, integrations and deployment.
+I'm **Luca Baeyens** ([lucabae](https://lucabae.com)), a Software & ML Engineer at [Euron](https://euron.world) based in Madrid. I've been writing code since 2022, before university: I started with the web because it was the fastest way to ship something real, and stayed with the backend: APIs, data models, authentication, integrations and deployment.
 
-I study Software Engineering at UPM (ETSISI) and teach Python and C to university students. I work mainly in Python, with C for the low-level parts, and I run my own Linux machines: Docker, Bash, self-hosting on a VPS.
+I study Software Engineering at UPM (ETSISI) and teach Python and C to university students. At Euron I work on custom machine learning models, data and voice pipelines, and web infrastructure. I work mainly in Python, with C for the low-level parts, and I run my own Linux machines: Docker, Bash, self-hosting on a VPS.
 
-Right now I'm moving from backend into machine learning and robotics from the software side: PyTorch, TorchVision and MuJoCo for simulation, perception and control, plus the maths underneath. Harvard CS50x, 2026.
+On the personal side, I'm moving into robotics from the software side: PyTorch, TorchVision and MuJoCo for simulation, perception and control, plus the maths underneath. Harvard CS50x, 2026.
 
 ## Projects
 
 ### [Mappex](https://github.com/lucabae/mappex)
 
-Indoor object mapping in MuJoCo with a simulated Skydio X2. Generates synthetic
-training images, detects objects with YOLO, projects detections into world
-coordinates using depth, and merges observations into a top-down map.
+Indoor object mapping in MuJoCo with a simulated Skydio X2. Generates synthetic training images, detects objects with YOLO, projects detections into world coordinates using depth, and merges observations into a top-down map.
 
 ### [Studyist](https://github.com/lucabae/studyist)
 
-Local-first study workspace. FastAPI, SQLite with FTS5, JWT auth, CalDAV sync with iCloud, spaced-repetition flashcards and LLM-generated exercises. Includes a pytest suite.
+Local-first study workspace. FastAPI, SQLite with FTS5, JWT auth, Hoy dashboard, CalDAV sync with iCloud, spaced-repetition flashcards and an in-browser Python runner powered by Pyodide. Includes a pytest suite.
+
+### [jev-youtube](https://github.com/lucabae/jev-youtube)
+
+Zero-build Manifest V3 Chrome and Safari extension that filters the YouTube home feed using vision models via OpenRouter, with local caching, cost caps, allow/block lists and a steer-taste feedback loop.
 
 ## Stack
 
 ```text
 Backend    Python · FastAPI · Django · Flask · REST · JWT · SQLite · PostgreSQL
-Robotics   Python · PyTorch · TorchVision · MuJoCo
+ML & Sim   Python · PyTorch · TorchVision · MuJoCo · OpenCV · NumPy
 Systems    C · Linux
 Frontend   React · TypeScript · Tailwind CSS
 Infra      Docker · Linux · Bash · Cloudflare · VPS · self-hosting
