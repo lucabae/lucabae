@@ -6,7 +6,7 @@
 
 I'm **Luca Baeyens** ([lucabae](https://lucabae.com)), a Software & ML Engineer at [Euron](https://euron.world) based in Madrid. I've been writing code since 2022, before university: I started with the web because it was the fastest way to ship something real, and stayed with the backend: APIs, data models, authentication, integrations and deployment.
 
-I study Software Engineering at UPM (ETSISI) and teach Python and C to university students. At Euron I work on custom machine learning models, data and voice pipelines, and web infrastructure. I work mainly in Python, with C for the low-level parts, and I run my own Linux machines: Docker, Bash, self-hosting on a VPS.
+I study Software Engineering at UPM (ETSISI) and teach Python and C to university students. At Euron I build proprietary ML systems end-to-end: custom 1D Convolutional Autoencoders & 1D-ResNets for multichannel time-series anomaly detection (PyTorch + FastAPI), from-scratch Wake-on-Word models (DS-CNN on Log-Mel + ~3,000-min synthetic TTS/noise pipeline), 90 dB-resilient voice pipelines (Silero VAD ONNX), and dataset-heavy LLM+RAG tooling. I work mainly in Python, with C for the low-level parts, and I run my own Linux machines: Docker, Bash, self-hosting on a VPS.
 
 On the personal side, I'm moving into robotics from the software side: PyTorch, TorchVision and MuJoCo for simulation, perception and control, plus the maths underneath. Harvard CS50x, 2026.
 
