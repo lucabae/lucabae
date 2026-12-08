@@ -12,25 +12,25 @@ On the personal side, I'm moving into robotics from the software side: PyTorch, 
 
 ## Projects
 
-### [Mappex](https://github.com/lucabae/mappex)
-
-Indoor object mapping in MuJoCo with a simulated Skydio X2. Generates synthetic training images, detects objects with YOLO, projects detections into world coordinates using depth, and merges observations into a top-down map.
-
 ### [Studyist](https://github.com/lucabae/studyist)
 
 Local-first study workspace. FastAPI, SQLite with FTS5, JWT auth, Hoy dashboard, CalDAV sync with iCloud, spaced-repetition flashcards and an in-browser Python runner powered by Pyodide. Includes a pytest suite.
 
-### [jev-youtube](https://github.com/lucabae/jev-youtube)
+### [Mappex](https://github.com/lucabae/mappex)
 
-Zero-build Manifest V3 Chrome and Safari extension that filters the YouTube home feed using vision models via OpenRouter, with local caching, cost caps, allow/block lists and a steer-taste feedback loop.
+Indoor object mapping in MuJoCo with a simulated Skydio X2. Generates synthetic training images, detects objects with YOLO, projects detections into world coordinates using depth, and merges observations into a top-down map.
+
+### [reNote](https://github.com/lucabae/reNote)
+
+A reMarkable 2 as a floating page on your desktop, over USB-C. Live ink into a macOS HUD, saved pages with their original strokes, a handwritten command mode and handoff to an AI agent.
 
 ### [MuSnatch](https://github.com/lucabae/MuSnatch)
 
 Native macOS menu bar app in Swift. Drop a Spotify track or YouTube video to fetch its artwork, title and BPM, trim the audio on an interactive waveform, and export a sample-accurate MP3 with cover art and ID3 tags intact.
 
-### [reNote](https://github.com/lucabae/reNote)
+### [jev-youtube](https://github.com/lucabae/jev-youtube)
 
-A reMarkable 2 as a floating page on your desktop, over USB-C. Live ink into a macOS HUD, saved pages with their original strokes, a handwritten command mode and handoff to an AI agent.
+Zero-build Manifest V3 Chrome and Safari extension that filters the YouTube home feed using vision models via OpenRouter, with local caching, cost caps, allow/block lists and a steer-taste feedback loop.
 
 ## Stack
 
