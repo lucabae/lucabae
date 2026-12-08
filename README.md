@@ -24,6 +24,14 @@ Local-first study workspace. FastAPI, SQLite with FTS5, JWT auth, Hoy dashboard,
 
 Zero-build Manifest V3 Chrome and Safari extension that filters the YouTube home feed using vision models via OpenRouter, with local caching, cost caps, allow/block lists and a steer-taste feedback loop.
 
+### [MuSnatch](https://github.com/lucabae/MuSnatch)
+
+Native macOS menu bar app in Swift. Drop a Spotify track or YouTube video to fetch its artwork, title and BPM, trim the audio on an interactive waveform, and export a sample-accurate MP3 with cover art and ID3 tags intact.
+
+### [reNote](https://github.com/lucabae/reNote)
+
+A reMarkable 2 as a floating page on your desktop, over USB-C. Live ink into a macOS HUD, saved pages with their original strokes, a handwritten command mode and handoff to an AI agent.
+
 ## Stack
 
 ```text
@@ -31,8 +39,9 @@ Backend    Python · FastAPI · Django · Flask · REST · JWT · SQLite · Post
 ML & Sim   Python · PyTorch · TorchVision · MuJoCo · OpenCV · NumPy
 Systems    C · Linux
 Frontend   React · TypeScript · Tailwind CSS
+Desktop    Swift · macOS
 Infra      Docker · Linux · Bash · Cloudflare · VPS · self-hosting
-Tools      Git · pytest · Selenium
+Tools      Git · pytest · Selenium · ffmpeg
 ```
 
 ## Links
